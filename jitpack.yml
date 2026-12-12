@@ -6,6 +6,6 @@ install:
    - id -a
    - ls -al
    - rm -Rfv ~/.m2/
-   - unzip local_maven_sqlitejdbc_1.0.31.zip
+   - unzip local_maven_sqlitejdbc_1.0.32.zip
    - mv -v .m2 ~/
 
